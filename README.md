@@ -13,6 +13,7 @@
 ## ⚡ Quick Byte
 - **Currently:** Leading Cross-functional Solutions & Tech Innovation at **HAS** (French National Authority for Health).
 - **Entrepreneurship:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** – a powerhouse suite of business productivity tools.
+- **Products:** Blog for Geek culture **[Elmesmar.fr](https://www.elmesmar.fr)** - 1Millions 600K followers, ...others Knod, Humaniteco
 - **Craft:** Turning complex legacy problems into elegant, type-safe, and user-centric architectures.
 - **Specialty:** Full-Stack Mastery, IoT Engineering, and Scalable SaaS Design.
 
@@ -36,12 +37,12 @@
     <td width="50%">
       <h3>💎 Kaptiv.app</h3>
       <p>A multi-tenant SaaS ecosystem designed to automate and scale business operations.</p>
-      <p><b>Stack:</b> Next.js 15, Clerk, Prisma, Stripe.</p>
+      <p><b>Stack:</b> Next.js 15, React, Clerk, Postgresql, Prisma, Stripe.</p>
     </td>
     <td width="50%">
       <h3>🏛️ HAS Architecture</h3>
       <p>Spearheading cross-functional solutions and tech innovation for the French National Authority for Health.</p>
-      <p><b>Focus:</b> Governance, Security, Scalability.</p>
+      <p><b>Focus:</b> Governance, Security, Scalability, devSecOps and IA</p>
     </td>
   </tr>
 </table>
