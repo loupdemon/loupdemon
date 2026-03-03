@@ -1,50 +1,74 @@
-# Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="25px"> I'm **Aghilas** (*pronounced “Harryless”*)  
+# Hi, I'm Aghilas <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px">
 
-### 🚀 Lead Software Architect · Full-Stack Developer · UI/UX Enthusiast  
-*Designing scalable systems, crafting elegant code, and turning bold ideas into powerful products.*  
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=loupdemon&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
+</p>
 
----
+### 🏗️ Lead Solutions Architect @ HAS | 🚀 Serial SaaS Founder | 💡 Tech Innovator
 
-## 👨‍💻 About Me
-- 🏗 **Lead Software Architect** with expertise in **Full-Stack Development** and **IoT solutions**  
-- 🎨 Strong focus on **UI/UX design** to build intuitive and impactful products  
-- 🌱 Lifelong learner, always exploring new technologies and approaches  
-- 🤝 Passionate about **open-source collaboration** and building communities  
-- 🎯 **2025 Mission**: Contribute more to open source and launch SaaS products that scale  
-- 📍 Based in **Paris, France** — open to international opportunities  
-- ⚡ Fun fact: I consider elegant, well-refactored code… *a work of art*  
-
-💼 **Companies I’ve contributed to:**  
-*HAS (Haute Autorité de Santé), EPITECH, Electricité de Strasbourg, Hager Group, Versusmind, Pasha (ex Aircampus), Quil’s Keeper, Layer Data, Sportyma, Knod…*  
+> **Bridging the gap between robust institutional architecture and agile startup innovation.** > I design scalable ecosystems for public health while crafting high-performance SaaS tools for the modern web.
 
 ---
 
-## 🎓 Academic Journey
-- 📐 **2013**: Baccalauréat in Mathematics  
-- 🛢 **2014–2015**: Petroleum Engineering – *Institut National des Hydrocarbures (Algeria)*  
-- ⚕ **2016**: Health & Medical Studies – *Université Paul Valéry (Montpellier)*  
-- 💻 **2018–2021**: BSc in Computer Science – *University of Strasbourg*  
-- 🧠 **2021–2023**: MSc in Software Engineering – *EPITECH*  
-- 🌐 **2023**: Specialization in **IoT Engineering**  
+## ⚡ Quick Byte
+- **Currently:** Leading Cross-functional Solutions & Tech Innovation at **HAS** (French National Authority for Health).
+- **Entrepreneurship:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** – a powerhouse suite of business productivity tools.
+- **Craft:** Turning complex legacy problems into elegant, type-safe, and user-centric architectures.
+- **Specialty:** Full-Stack Mastery, IoT Engineering, and Scalable SaaS Design.
 
 ---
 
-## 🌍 Let’s Connect
-[<img src="https://raw.githubusercontent.com/devicons/devicon/9f4f5cdb393299a81125eb5127929ea7bfe42889/icons/linkedin/linkedin-plain.svg" width="26px" align="left" />](https://www.linkedin.com/in/azzougaghilas/)  
-**[LinkedIn Profile](https://www.linkedin.com/in/azzougaghilas/)**  
-
-[<img src="https://mir-s3-cdn-cf.behance.net/project_modules/source/945b0225337909.563440870421b.png" width="26px" align="left" />](https://aghilas.fr/)  
-**[Visit My Portfolio](https://aghilas.fr/)**  
+## 🛠️ My Tech Universe
+<p align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+</p>
 
 ---
 
-## 📊 GitHub Stats
-<!--a href="https://github.com/loupdemon">
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=loupdemon&count_private=true&show_icons=true&hide=stars,issues&theme=tokyonight" />
-</a-->  
+## 🚀 Featured Ventures
+<table>
+  <tr>
+    <td width="50%">
+      <h3>💎 Kaptiv.app</h3>
+      <p>A multi-tenant SaaS ecosystem designed to automate and scale business operations.</p>
+      <p><b>Stack:</b> Next.js 15, Clerk, Prisma, Stripe.</p>
+    </td>
+    <td width="50%">
+      <h3>🏛️ HAS Architecture</h3>
+      <p>Spearheading cross-functional solutions and tech innovation for the French National Authority for Health.</p>
+      <p><b>Focus:</b> Governance, Security, Scalability.</p>
+    </td>
+  </tr>
+</table>
 
-<br/>  
+---
 
-<a href="https://github.com/loupdemon">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=loupdemon&layout=compact&hide=Vue,Java&theme=tokyonight&langs_count=6" />
-</a>  
+## 📈 Engineering Stats
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=loupdemon&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=loupdemon&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=loupdemon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🤝 Let's Connect
+<p align="left">
+  <a href="https://www.linkedin.com/in/azzougaghilas/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://aghilas.fr/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=aboutdotme&logoColor=white" /></a>
+  <a href="mailto:contact@aghilas.fr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
+</p>
