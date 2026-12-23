@@ -4,20 +4,36 @@
   <img src="https://komarev.com/ghpvc/?username=loupdemon&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
 </p>
 
-### 🏗️ Lead IS & Innovation Architect @ HAS | 🤖 AI Systems & GPU Infra | 🚀 SaaS Founder & Fractional CTO
+### 🏗️ Lead IS & Innovation Architect @ HAS | 🤖 AI Systems & GPU Infra | 🎯 CIO Advisory & Fractional CTO
 
 > **Bridging sovereign health-grade architecture, GPU-accelerated AI, and high-velocity product engineering.**  
-> Designing resilient ecosystems, agentic workflows, and open-weights AI pipelines alongside multi-tenant SaaS suites and custom client platforms.
+> Advising CIOs on enterprise transformation while designing resilient ecosystems, agentic workflows, open-weights AI pipelines, and multi-tenant SaaS platforms.
 
 ---
 
 ## ⚡ Quick Byte
 - **Currently:** Lead IS & Innovation Architect at **HAS** (French National Authority for Health) — cross-functional architecture, governance, security, DevSecOps, and applied AI.
+- **Advisory & Consulting:** Supporting **CIOs (DSI)** and leadership teams on digital transformation, **IS Urbanization**, **API Gateways**, **IAM**, **Cybersecurity**, and engineering strategy.
 - **AI & Compute:** Hands-on experience with **GPU clusters/inference**, **AI Agents** (tool use, orchestration, RAG, evals), **open-weights models**, quantization, and privacy-preserving deployments.
 - **SaaS Products:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** (all-in-one multi-sector CRM & business suite) and **[Aurasolution.fr](https://aurasolution.fr)** (hotel management & hospitality SaaS).
 - **CTO & Client Engineering:** Technical lead, developer, and platform manager for independent professionals, agencies, and SMEs — including **[Debarrasiledefrance.fr](https://debarrasiledefrance.fr)**, **[Studioxl.fr](https://studioxl.fr)**, and other custom web & software products.
 - **Media & Other Projects:** Founder of **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), plus **Knod**, **Humaniteco**, and additional web/software builds.
-- **Craft:** Turning legacy constraints and high-compliance environments into maintainable, observable, type-safe systems.
+
+---
+
+## 🎓 Certifications & Credentials
+- **Microsoft** — AI Skills / **Copilot Studio** Certified
+- **AMD** — **ROCm Certified Associate**
+- **Governance, Security & Architecture** — Continuous executive & technical certification track (ISO 27001/27002/27005, IT Governance & Risk Management, IAM/Active Directory & Cybersecurity)
+
+---
+
+## 🎯 Advisory & Consulting Services (CIO / DSI)
+I partner with CIOs, CTOs, and executives to structure, secure, and scale complex information systems:
+- **IS Urbanization & Enterprise Architecture:** Target architecture blueprints, legacy modernization, decoupling strategies, and governance frameworks.
+- **IAM & API Management:** Identity governance (SSO, federation, RBAC), API gateways, and zero-trust integration patterns.
+- **Cybersecurity & Sovereign AI:** Risk-driven architecture, DevSecOps industrialization, compliance-by-design, and on-premise/sovereign AI governance.
+- **Engineering Strategy & Transformation:** Development standards, CI/CD maturity, team enablement, and roadmap execution.
 
 ---
 
@@ -28,6 +44,7 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
+  <img src="https://img.shields.io/badge/AMD_ROCm-ED1C24?style=for-the-badge&logo=amd&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
