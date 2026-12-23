@@ -4,18 +4,18 @@
   <img src="https://komarev.com/ghpvc/?username=loupdemon&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
 </p>
 
-### 🏗️ Lead Solutions Architect @ HAS | 🚀 Serial SaaS Founder | 💡 Tech Innovator
+### 🏗️ Lead IS & Innovation Architect @ HAS | 🤖 AI Systems & GPU Infra | 🚀 SaaS Founder
 
-> **Bridging the gap between robust institutional architecture and agile startup innovation.** > I design scalable ecosystems for public health while crafting high-performance SaaS tools for the modern web.
+> **Bridging sovereign health-grade architecture, GPU-accelerated AI, and high-velocity product engineering.**  
+> Designing resilient ecosystems, agentic workflows, and open-weights AI pipelines alongside multi-tenant SaaS platforms.
 
 ---
 
 ## ⚡ Quick Byte
-- **Currently:** Leading Cross-functional Solutions & Tech Innovation at **HAS** (French National Authority for Health).
-- **Entrepreneurship:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** – a powerhouse suite of business productivity tools.
-- **Products:** Blog for Geek culture **[Elmesmar.fr](https://www.elmesmar.fr)** - 1Millions 600K followers, ...others Knod, Humaniteco
-- **Craft:** Turning complex legacy problems into elegant, type-safe, and user-centric architectures.
-- **Specialty:** Full-Stack Mastery, IoT Engineering, and Scalable SaaS Design.
+- **Currently:** Lead IS & Innovation Architect at **HAS** (French National Authority for Health) — cross-functional architecture, governance, security, DevSecOps, and applied AI.
+- **AI & Compute:** Hands-on experience with **GPU clusters/inference**, **AI Agents** (tool use, orchestration, RAG, evals), **open-weights models**, quantization, and privacy-preserving deployments.
+- **Ventures:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** (business productivity SaaS suite) & **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), plus **Knod** and **Humaniteco**.
+- **Craft:** Turning legacy constraints and high-compliance environments into maintainable, observable, type-safe systems.
 
 ---
 
@@ -23,37 +23,44 @@
 <p align="left">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white" />
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
 ---
 
-## 🚀 Featured Ventures
+## 🚀 Featured Ventures & Pillars
 <table>
   <tr>
-    <td width="50%">
-      <h3>💎 Kaptiv.app</h3>
-      <p>A multi-tenant SaaS ecosystem designed to automate and scale business operations.</p>
-      <p><b>Stack:</b> Next.js 15, React, Clerk, Postgresql, Prisma, Stripe.</p>
+    <td width="33%">
+      <h3>🏛️ HAS — IS & Innovation</h3>
+      <p>Cross-functional solutions architecture, governance, security, DevSecOps, and applied AI for public health.</p>
+      <p><b>Focus:</b> Compliance, Sovereignty, Scalability, AI Guardrails.</p>
     </td>
-    <td width="50%">
-      <h3>🏛️ HAS Architecture</h3>
-      <p>Spearheading cross-functional solutions and tech innovation for the French National Authority for Health.</p>
-      <p><b>Focus:</b> Governance, Security, Scalability, devSecOps and IA</p>
+    <td width="33%">
+      <h3>🤖 AI, GPUs & Open-Weights</h3>
+      <p>Self-hosted inference, agentic workflows, retrieval pipelines, evaluation harnesses, and cost/latency tuning.</p>
+      <p><b>Focus:</b> Open-Weights LLMs, Agents, vLLM/TGI, Observability.</p>
+    </td>
+    <td width="33%">
+      <h3>💎 Kaptiv.app & Media</h3>
+      <p>Multi-tenant SaaS automation plus high-reach digital products (Elmesmar, Knod, Humaniteco).</p>
+      <p><b>Stack:</b> Next.js, React, Prisma, PostgreSQL, Stripe.</p>
     </td>
   </tr>
 </table>
 
 ---
 
-## 📈 Engineering Stats
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=loupdemon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
+## 🧩 Public Artifacts (Private-First Workflow)
+Because most of my day-to-day engineering lives in private repositories, this profile highlights sanitized architecture notes and reusable patterns:
+- **ADR & Governance Templates** — decision records, threat modeling, and AI risk checklists
+- **Agent & Eval Patterns** — structured outputs, guardrails, and regression testing blueprints
+- **GPU Serving Notes** — throughput vs. VRAM trade-offs and routing strategies
 
 ---
 
