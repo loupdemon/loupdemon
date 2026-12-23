@@ -1,10 +1,8 @@
 name: Generate Profile Stats
 
 on:
-  # Exécution automatique toutes les 24h (à 03h00 UTC)
   schedule:
     - cron: "0 3 * * *"
-  # Permet de lancer manuellement depuis l'onglet Actions
   workflow_dispatch:
 
 permissions:
@@ -23,15 +21,11 @@ jobs:
           filename: profile-metrics.svg
           token: ${{ secrets.ACCESS_TOKEN }}
           base: header, activity, repositories
-          base_indepth: yes
           config_timezone: Europe/Paris
           plugin_isocalendar: yes
           plugin_languages: yes
           plugin_languages_limit: 8
-          plugin_languages_indepth: yes
-          plugin_languages_analysis_timeout: 15
+          plugin_languages_indepth: no
+          plugin_languages_analysis_timeout: 30
           plugin_languages_sections: most-used
           plugin_lines: no
-          # Exclut les dépôts privés de l'affichage nominatif (garde uniquement les stats agrégées)
-          repositories_batch: 100
-          base_repositories: yes
