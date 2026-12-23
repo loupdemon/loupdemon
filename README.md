@@ -17,7 +17,17 @@
 - **AI & Compute:** Hands-on experience with **GPU clusters/inference**, **AI Agents** (tool use, orchestration, RAG, evals), **open-weights models**, quantization, and privacy-preserving deployments.
 - **SaaS Products:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** (all-in-one multi-sector CRM & business suite) and **[Aurasolution.fr](https://aurasolution.fr)** (hotel management & hospitality SaaS).
 - **CTO & Client Engineering:** Technical lead, developer, and platform manager for independent professionals, agencies, and SMEs — including **[Debarrasiledefrance.fr](https://debarrasiledefrance.fr)**, **[Studioxl.fr](https://studioxl.fr)**, and other custom web & software products.
-- **Media & Other Projects:** Founder of **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), plus **Knod**, **Humaniteco**, and additional web/software builds.
+- **Media, Education & Other Projects:** Founder of **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), **Master / IoT & HMI mentoring** (Epitech), plus **Knod**, **Humaniteco**, and additional web/software builds.
+
+---
+
+## 🧠 How I Work & Signal
+- **Proof of Scale (Private + Public):** 1,460 repositories, 108 contributed repos, and 96.3 GB of engineering history — continuous shipping across institutional, SaaS, and client systems.
+- **Decision Posture:** I decide via **ADRs, threat/risk modeling, and TCO**, not hype cycles.
+- **AI FinOps & Sovereignty:** Explicit trade-offs between **open-weights / on-prem vs. cloud**, VRAM/latency budgets, eval harnesses, and guardrails.
+- **90-Day Missions:** Urbanization framing, critical legacy recovery, AI/security guardrails, and product engineering alignment.
+- **Non-Negotiables:** No lock-in by default, no black-box AI without evaluation & traceability, no over-engineering without ROI.
+- **Now / Next:** *Now:* sovereign AI governance & GPU serving · *Next:* DevSecOps industrialization & multi-tenant SaaS scale.
 
 ---
 
@@ -107,7 +117,6 @@ Because most of my day-to-day engineering lives in private repositories, this pr
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=loupdemon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
-
 
 ---
 
