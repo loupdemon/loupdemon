@@ -100,8 +100,6 @@ Because most of my day-to-day engineering lives in private repositories, this pr
 
 ## 📈 Engineering Stats
 
-## 📈 Engineering Stats
-
 <p align="center">
   <img src="./profile-metrics.svg" alt="Aghilas GitHub Metrics" />
 </p>
