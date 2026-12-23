@@ -100,14 +100,16 @@ Because most of my day-to-day engineering lives in private repositories, this pr
 
 ## 📈 Engineering Stats
 
+## 📈 Engineering Stats
+
+<p align="center">
+  <img src="./profile-metrics.svg" alt="Aghilas GitHub Metrics" />
+</p>
+
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=loupdemon&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=loupdemon&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=loupdemon&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
-</p>
 
 ---
 
