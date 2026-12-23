@@ -4,17 +4,19 @@
   <img src="https://komarev.com/ghpvc/?username=loupdemon&label=Profile%20Views&color=0e76a8&style=flat" alt="Views" />
 </p>
 
-### 🏗️ Lead IS & Innovation Architect @ HAS | 🤖 AI Systems & GPU Infra | 🚀 SaaS Founder
+### 🏗️ Lead IS & Innovation Architect @ HAS | 🤖 AI Systems & GPU Infra | 🚀 SaaS Founder & Fractional CTO
 
 > **Bridging sovereign health-grade architecture, GPU-accelerated AI, and high-velocity product engineering.**  
-> Designing resilient ecosystems, agentic workflows, and open-weights AI pipelines alongside multi-tenant SaaS platforms.
+> Designing resilient ecosystems, agentic workflows, and open-weights AI pipelines alongside multi-tenant SaaS suites and custom client platforms.
 
 ---
 
 ## ⚡ Quick Byte
 - **Currently:** Lead IS & Innovation Architect at **HAS** (French National Authority for Health) — cross-functional architecture, governance, security, DevSecOps, and applied AI.
 - **AI & Compute:** Hands-on experience with **GPU clusters/inference**, **AI Agents** (tool use, orchestration, RAG, evals), **open-weights models**, quantization, and privacy-preserving deployments.
-- **Ventures:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** (business productivity SaaS suite) & **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), plus **Knod** and **Humaniteco**.
+- **SaaS Products:** Architect & Founder of **[Kaptiv.app](https://kaptiv.app)** (all-in-one multi-sector CRM & business suite) and **[Aurasolution.fr](https://aurasolution.fr)** (hotel management & hospitality SaaS).
+- **CTO & Client Engineering:** Technical lead, developer, and platform manager for independent professionals, agencies, and SMEs — including **[Debarrasiledefrance.fr](https://debarrasiledefrance.fr)**, **[Studioxl.fr](https://studioxl.fr)**, and other custom web & software products.
+- **Media & Other Projects:** Founder of **[Elmesmar.fr](https://www.elmesmar.fr)** (geek culture media, ~1.6M followers), plus **Knod**, **Humaniteco**, and additional web/software builds.
 - **Craft:** Turning legacy constraints and high-compliance environments into maintainable, observable, type-safe systems.
 
 ---
@@ -36,23 +38,38 @@
 ## 🚀 Featured Ventures & Pillars
 <table>
   <tr>
-    <td width="33%">
+    <td width="50%">
       <h3>🏛️ HAS — IS & Innovation</h3>
       <p>Cross-functional solutions architecture, governance, security, DevSecOps, and applied AI for public health.</p>
       <p><b>Focus:</b> Compliance, Sovereignty, Scalability, AI Guardrails.</p>
     </td>
-    <td width="33%">
+    <td width="50%">
       <h3>🤖 AI, GPUs & Open-Weights</h3>
       <p>Self-hosted inference, agentic workflows, retrieval pipelines, evaluation harnesses, and cost/latency tuning.</p>
       <p><b>Focus:</b> Open-Weights LLMs, Agents, vLLM/TGI, Observability.</p>
     </td>
-    <td width="33%">
-      <h3>💎 Kaptiv.app & Media</h3>
-      <p>Multi-tenant SaaS automation plus high-reach digital products (Elmesmar, Knod, Humaniteco).</p>
-      <p><b>Stack:</b> Next.js, React, Prisma, PostgreSQL, Stripe.</p>
+  </tr>
+  <tr>
+    <td width="50%">
+      <h3>💎 Kaptiv.app — Multi-Sector Suite & CRM</h3>
+      <p>An all-in-one modular SaaS ecosystem built for diverse industries and operators — full CRM, project management, budgeting, invoicing, inventory, and workflow automation.</p>
+      <p><b>Stack:</b> Next.js, TypeScript, Prisma, PostgreSQL, Stripe.</p>
+    </td>
+    <td width="50%">
+      <h3>🏨 Aurasolution.fr — Hotel Management SaaS</h3>
+      <p>Multi-tenant hospitality software featuring property operations, booking engine, multilingual storefront, and integrated payment flows.</p>
+      <p><b>Focus:</b> Multi-tenancy, Booking Workflows, Stripe Connect.</p>
     </td>
   </tr>
 </table>
+
+---
+
+## 🧑‍💻 Fractional CTO & Client Platforms
+Beyond proprietary SaaS, I design, build, operate, and maintain production websites and custom software for independent professionals, real estate agencies, and local businesses:
+- **[Debarrasiledefrance.fr](https://debarrasiledefrance.fr)** — Service platform & local SEO architecture
+- **[Studioxl.fr](https://studioxl.fr)** — Real estate agency web platform & digital storefront
+- **Plus additional web apps, media properties & software** — including **[Elmesmar.fr](https://www.elmesmar.fr)**, **Knod**, **Humaniteco**, and bespoke client tools.
 
 ---
 
